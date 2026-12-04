@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Productivity Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Greeting -->
+        <header>
+            <div>
+                <h1 id="greeting">Good Evening!</h1>
+                <p id="date"></p>
+                <p id="clock"></p>
+                <p>Welcome, <span id="displayName">Student</span>!</p>
+            </div>
+            <button id="themeButton">🌙 Dark Mode</button>
+        </header>
+
+        <!-- Custom Name -->
+        <section class="card">
+            <h2>Personalize Your Dashboard</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button id="saveName">Save Name</button>
+        </section>
+
+        <main class="grid">
+
+            <!-- Focus Timer -->
+            <section class="card">
+                <h2>⏱ Focus Timer</h2>
+                <div id="timer">25:00</div>
+
+                <div class="buttons">
+                    <button id="startButton">Start</button>
+                    <button id="stopButton">Stop</button>
+                    <button id="resetButton">Reset</button>
+                </div>
+            </section>
+
+            <!-- To Do List -->
+            <section class="card">
+                <h2>📝 To-Do List</h2>
+
+                <div class="input-group">
+                    <input type="text" id="taskInput"
+                        placeholder="Add your task...">
+                    <button id="addTask">Add</button>
+                </div>
+
+                <ul id="taskList"></ul>
+            </section>
+
+            <!-- Quick Links -->
+            <section class="card">
+                <h2>🔗 Quick Links</h2>
+
+                <div class="input-group">
+                    <input type="text" id="linkName"
+                        placeholder="Website name">
+                    <input type="url" id="linkUrl"
+                        placeholder="https://example.com">
+                    <button id="addLink">Add</button>
+                </div>
+
+                <ul id="linkList"></ul>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
